@@ -1,0 +1,35 @@
+id,map_name,state,district,candidate_rank,display_name,latitude,longitude,category
+9,Auroville,Puducherry,Viluppuram,1,"Auroville Foundation, Bliss Road, Horizon, Auroville, Vanur, Viluppuram, Tamil Nadu, 605101, India",12.0094119,79.8117879,foundation
+9,Auroville,Puducherry,Viluppuram,2,"Auroville Radio, Bliss Road, Horizon, Auroville, Vanur, Viluppuram, Tamil Nadu, 605101, India",12.0098532,79.8109509,studio
+9,Auroville,Puducherry,Viluppuram,3,"Auroville Design Consultants, Bliss Road, Horizon, Auroville, Vanur, Viluppuram, Tamil Nadu, 605101, India",12.0164612,79.8104022,architect
+9,Auroville,Puducherry,Viluppuram,4,"Auroville Windmill, Bliss Road, Horizon, Auroville, Vanur, Viluppuram, Tamil Nadu, 605101, India",12.0170697,79.8148229,tower
+9,Auroville,Puducherry,Viluppuram,5,"Auroville Earth Institute, Bliss Road, Horizon, Auroville, Vanur, Viluppuram, Tamil Nadu, 605101, India",12.0165928,79.8101457,research_institute
+22,Dooars,West Bengal,Jalpaiguri,1,"Dooars Green Resort, NH717, Chalsa, Matiali, Jalpaiguri, West Bengal, 735206, India",26.8256647,88.798926,hotel
+22,Dooars,West Bengal,Jalpaiguri,2,"Dooars Palm, NH717, Chalsa, Matiali, Jalpaiguri, West Bengal, 735206, India",26.828246,88.7992727,hotel
+23,Doodhpathri,Jammu and Kashmir,Budgam,1,"Doodhpathri, Khansahib Tehsil, Budgam, Jammu and Kashmir, India",33.8614179,74.5671701,locality
+42,Kolli Hills,Tamil Nadu,Namakkal,1,"KOLLI HILLS, Namakkal, Tamil Nadu, 637411, India",11.3221258,78.3935117,administrative
+48,Mainpat,Chhattisgarh,Surguja,1,"Mainpat Tahsil, Surguja, Chhattisgarh, India",22.7964591,83.3061887,administrative
+49,Majuli,Assam,Majuli,1,"Majuli, Assam, India",27.0219529,94.327423,administrative
+50,Malshej Ghat,Maharashtra,Pune,1,"Malshej Ghat MTDC Resort, NH222, Patakwadi, Pargaon, Murbad Subdistrict, Thane, Maharashtra, India",19.3416931,73.7908045,hotel
+58,Nubra Valley,Ladakh,Leh,1,"India Post, Leh-Hundar Road, Diskit, Nubra, Ladakh, 194401, India",34.5519251,77.5480778,post_office
+58,Nubra Valley,Ladakh,Leh,2,"India Burtsa Nala camp, Burtsa Nala Road, Nubra, Ladakh, India",35.148212,78.0991432,checkpoint
+58,Nubra Valley,Ladakh,Leh,3,"Wari La - Nubra Valley, Sakti, Leh district, Ladakh, India",33.9843634,77.817353,tertiary
+58,Nubra Valley,Ladakh,Leh,4,"Wari La - Nubra Valley, Sakti Tukchu, Leh district, Ladakh, India",34.0006672,77.8201666,tertiary
+58,Nubra Valley,Ladakh,Leh,5,"Wari La - Nubra Valley, Nubra, Ladakh, India",34.0753639,77.8288734,tertiary
+59,Ooty,Tamil Nadu,Nilgiris,1,"Udhagamandalam, Nilgiris, Tamil Nadu, 643001, India",11.4126769,76.7030504,town
+61,Pangong Lake,Ladakh,Leh,1,"Pangong Lake, Churshul road, Merak, Leh district, Ladakh, India",33.8210504,78.6087514,attraction
+63,Pelling,Sikkim,West Sikkim,1,"SubCentre, Pelling, MDR, Gyalshing, Sikkim, 737113, India",27.3214615,88.2378376,centre
+64,Polo Forest,Gujarat,Sabarkantha,1,"Vijaynagar (Polo) Forest, Vijayanagar Taluka, Sabarkantha, Gujarat, India",23.9531558,73.2815255,wood
+64,Polo Forest,Gujarat,Sabarkantha,2,"Vijaynagar (Polo) Forest, Vijayanagar Taluka, Sabarkantha, Gujarat, India",23.8563254,73.2835003,scrub
+64,Polo Forest,Gujarat,Sabarkantha,3,"The Fern Sattva Resort, Polo Forest, NH58, Vijayanagar Taluka, Sabarkantha, Gujarat, India",23.9970139,73.241064,hotel
+66,Qutub Minar,Delhi,South Delhi,1,"Qutb Minar, Kalka Das Marg, Mehrauli, South, Delhi, South Delhi, Delhi, 110030, India",28.524413,77.1854501,yes
+66,Qutub Minar,Delhi,South Delhi,2,"Qutub Minar, Kalka Das Marg, Lado Sarai, South, Delhi, South Delhi, Delhi, 110030, India",28.5265698,77.1859674,bus_stop
+71,Rock Garden,Chandigarh,Chandigarh,1,"Rock Garden, Sector 1, Ward 1, Chandigarh, 160001, India",30.7531959,76.8066302,garden
+78,Sundarbans,West Bengal,South 24 Parganas,1,"Royal Sundarbans Wild Resort, Lot-126, Basanti, South 24 Parganas, West Bengal, India",22.0315881,88.6873161,religious
+78,Sundarbans,West Bengal,South 24 Parganas,2,"Prakrity Village Resort Sundarbans, Satjalea Bazaar, Satjalia, Gosaba, South 24 Parganas, West Bengal, India",22.1201232,88.8483445,hotel
+78,Sundarbans,West Bengal,South 24 Parganas,3,"Backpackers Sundarbans Eco-Village, Satjalea Bazaar, Satjalia, Gosaba, South 24 Parganas, West Bengal, India",22.1530745,88.8575842,camp_site
+78,Sundarbans,West Bengal,South 24 Parganas,4,"Prakrity Village Resort Sundarbans, Satjalea Bazaar, Satjalia, Gosaba, South 24 Parganas, West Bengal, India",22.1200137,88.8485813,hotel
+78,Sundarbans,West Bengal,South 24 Parganas,5,"Royal Sundarbans Wild Resort, Jharkhali Park Road, Lot-126, Basanti, South 24 Parganas, West Bengal, India",22.0316043,88.6870131,cave_entrance
+84,Unakoti,Tripura,Unakoti,1,"R.G.M Hospital Blood Bank Unakoti, NH208A, Kailashahar, Gournagar, Kailashahar, Unakoti, Tripura, 799277, India",24.3175114,92.0022047,blood_bank
+84,Unakoti,Tripura,Unakoti,2,"District Hospital, Unakoti, NH208A, Kailashahar, Gournagar, Kailashahar, Unakoti, Tripura, 799279, India",24.304628,92.033346,hospital
+86,Valmiki Nagar,Bihar,West Champaran,1,"Valmiki Nagar, Gol Chowk, Valmikinagar, Sidhaw, West Champaran, Bihar, India",27.4313365,83.9217315,post_office

@@ -1,0 +1,812 @@
+{
+  "auli": {
+    "status": "DOWNLOADED",
+    "destination": "Auli",
+    "image": "/destinations/catalog/8fd4a09d4776eadb7261.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Auli_Himalayas.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Vaibhav_369&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Vaibhav 369 (page does not exist)\">Vaibhav 369</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kohima": {
+    "status": "DOWNLOADED",
+    "destination": "Kohima",
+    "image": "/destinations/catalog/527dd503807a729cd582.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Capital_Cultural_Hall.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:The_Anonymous_Earthling&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:The Anonymous Earthling (page does not exist)\">The Anonymous Earthling</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "puri": {
+    "status": "DOWNLOADED",
+    "destination": "Puri",
+    "image": "/destinations/catalog/c1264e6857069ae42908.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:At_Puri_beach_02.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Kritzolina\" title=\"User:Kritzolina\">Kritzolina</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "reiek": {
+    "status": "DOWNLOADED",
+    "destination": "Reiek",
+    "image": "/destinations/catalog/0b26053ba9c3564cf2ed.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Reiek.JPG",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Coolcolney\" title=\"User:Coolcolney\">Coolcolney</a>",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "mainpat": {
+    "status": "DOWNLOADED",
+    "destination": "Mainpat",
+    "image": "/destinations/catalog/9fd7ba18905f0ddc5399.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MAINPAT,AMBIKAPUR_CG.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Imsbhu2016&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Imsbhu2016 (page does not exist)\">Imsbhu2016</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "srinagar": {
+    "status": "DOWNLOADED",
+    "destination": "Srinagar",
+    "image": "/destinations/catalog/39e85b31884743a1dca8.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_and_Yellow_Tulips.JPG",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Abdars\" title=\"User:Abdars\">Abdars</a>",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "darjeeling": {
+    "status": "DOWNLOADED",
+    "destination": "Darjeeling",
+    "image": "/destinations/catalog/69248fd7516f9f59f255.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:DarjeelingTrainFruitshop_(2).jpg",
+    "artist": "<p><a href=\"//commons.wikimedia.org/wiki/User:Knipptang\" title=\"User:Knipptang\">Arne H\u00fcckelheim</a>\n</p>\n2010-09-21 12:41:53 This is a cropped in which the glare has been lessened",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "valparai": {
+    "status": "DOWNLOADED",
+    "destination": "Valparai",
+    "image": "/destinations/catalog/2557b04b3af32415d412.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tea_Estates_in_Valparai.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kkdi63&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kkdi63 (page does not exist)\">Kkdi63</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "talpona beach": {
+    "status": "DOWNLOADED",
+    "destination": "Talpona Beach",
+    "image": "/destinations/catalog/0bb433f6aafa86b97579.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Talpona_jettty_II.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:TonyMGoa&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:TonyMGoa (page does not exist)\">TonyMGoa</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ziro": {
+    "status": "DOWNLOADED",
+    "destination": "Ziro",
+    "image": "/destinations/catalog/8ccaf354f81623562b00.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A_cross_section_of_luch_green_valley_of_Ziro.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Arunachal2007&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Arunachal2007 (page does not exist)\">Arunachal2007</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "agatti": {
+    "status": "DOWNLOADED",
+    "destination": "Agatti",
+    "image": "/destinations/catalog/8391f6f14e93140ddcff.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Agatti_Airstrip.jpg",
+    "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/25446706@N00\">Julio</a>",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "kalesar": {
+    "status": "DOWNLOADED",
+    "destination": "Kalesar",
+    "image": "/destinations/catalog/f9c8defceef994a468f3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalesar_as_seen_by_a_Phone_01.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Firefly_can_fly&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Firefly can fly (page does not exist)\">Firefly can fly</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "rishikesh": {
+    "status": "DOWNLOADED",
+    "destination": "Rishikesh",
+    "image": "/destinations/catalog/838eedee84b86bd09593.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Trayambakeshwar_Temple_VK.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:VK1983&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:VK1983 (page does not exist)\">VK1983</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "dandeli": {
+    "status": "DOWNLOADED",
+    "destination": "Dandeli",
+    "image": "/destinations/catalog/dc57a731befb8458c262.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dandeli,_River_Kali.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Vaibhavipakhare&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Vaibhavipakhare (page does not exist)\">Vaibhavipakhare</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "araku valley": {
+    "status": "DOWNLOADED",
+    "destination": "Araku Valley",
+    "image": "/destinations/catalog/2067a74ab8a1190b3b4b.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Araku-valley.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Eswararaokenguva&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Eswararaokenguva (page does not exist)\">Eswararaokenguva</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "daringbadi": {
+    "status": "DOWNLOADED",
+    "destination": "Daringbadi",
+    "image": "/destinations/catalog/800dfa8e6c42e106fa70.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lover%27s_point,_Daringbadi.jpg",
+    "artist": "The original uploader was <a href=\"https://en.wikipedia.org/wiki/bn:User:%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%80%E0%A6%AA_%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0\" class=\"extiw\" title=\"w:bn:User:\u09b8\u09a8\u09cd\u09a6\u09c0\u09aa \u09b8\u09b0\u0995\u09be\u09b0\">\u09b8\u09a8\u09cd\u09a6\u09c0\u09aa \u09b8\u09b0\u0995\u09be\u09b0</a> at <a href=\"https://en.wikipedia.org/wiki/bn:\" class=\"extiw\" title=\"w:bn:\">Bangla Wikipedia</a>.",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "rock garden": {
+    "status": "DOWNLOADED",
+    "destination": "Rock Garden",
+    "image": "/destinations/catalog/9c32f9f86a3c943c809a.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chandigarh_Rock_Garden_4.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Ijon\" title=\"User:Ijon\">Ijon</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "silvassa": {
+    "status": "DOWNLOADED",
+    "destination": "Silvassa",
+    "image": "/destinations/catalog/94bdc08da61b19a46b1b.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dadra_and_Nagar_Haveli_Silvassa_3.jpg",
+    "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/11124467@N02\">Sharada Prasad CS</a> from Berkeley, India",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "sukhna lake": {
+    "status": "DOWNLOADED",
+    "destination": "Sukhna Lake",
+    "image": "/destinations/catalog/199f05b508763a734fbe.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sukhna_Lake_Chandigarh_India.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Unpetitprole\" title=\"User:Unpetitprole\">Unpetitprole</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "gangtok": {
+    "status": "DOWNLOADED",
+    "destination": "Gangtok",
+    "image": "/destinations/catalog/b853c5a222a3c3044c36.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kangch-Goechala.jpg",
+    "artist": "<a href=\"https://en.wikipedia.org/wiki/User:Ashinpt\" class=\"extiw\" title=\"en:User:Ashinpt\">Ashinpt</a> at enwiki",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "dzuko valley": {
+    "status": "DOWNLOADED",
+    "destination": "Dzuko Valley",
+    "image": "/destinations/catalog/fbf7c0239a757c1bee1f.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_(edit).jpg",
+    "artist": "<p><b>Original: </b> <a href=\"//commons.wikimedia.org/w/index.php?title=User:Samudra_bikash_hazarika&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Samudra bikash hazarika (page does not exist)\">Samudra Bikash Hazarika</a>\n</p>\n<small style=\"font-size:85%;\"><b>Derivative work: </b> <a href=\"//commons.wikimedia.org/wiki/User:UnpetitproleX\" title=\"User:UnpetitproleX\">UnpetitproleX</a></small>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bhandardara": {
+    "status": "DOWNLOADED",
+    "destination": "Bhandardara",
+    "image": "/destinations/catalog/c7156c9e95218be6020e.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bhandardara_lake.jpg",
+    "artist": "Amod Bhagwat",
+    "license": "Public domain",
+    "license_url": ""
+  },
+  "kodaikanal": {
+    "status": "DOWNLOADED",
+    "destination": "Kodaikanal",
+    "image": "/destinations/catalog/401f78da44129be77032.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:KARTY_JazZ\" title=\"User:KARTY JazZ\">KARTY JazZ</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "harike": {
+    "status": "DOWNLOADED",
+    "destination": "Harike",
+    "image": "/destinations/catalog/11690815ad32bbff548a.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Harike.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Journojp\" title=\"User:Journojp\">Jaypee</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "lambasingi": {
+    "status": "DOWNLOADED",
+    "destination": "Lambasingi",
+    "image": "/destinations/catalog/02563d2ef7245d361161.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Valley_near_lambasinghi.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:IM3847\" class=\"mw-redirect\" title=\"User:IM3847\">IM3847</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "malshej ghat": {
+    "status": "DOWNLOADED",
+    "destination": "Malshej Ghat",
+    "image": "/destinations/catalog/169f341876afa711e168.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Malshej_Ghat_from_the_top.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:KartikMistry\" title=\"User:KartikMistry\">KartikMistry</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "mandu": {
+    "status": "DOWNLOADED",
+    "destination": "Mandu",
+    "image": "/destinations/catalog/a23d097c23ebd02e9b9e.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:JahazMahal.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Theaaminkhan\" title=\"User:Theaaminkhan\">Aamin</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "spiti valley": {
+    "status": "DOWNLOADED",
+    "destination": "Spiti Valley",
+    "image": "/destinations/catalog/e9680a9a9d429021c04d.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Spiti_River_Kaza_Himachal_Jun18_D72_7232.jpg",
+    "artist": "<table class=\"toccolours\" style=\"width:100%; margin-top:10px;\" cellpadding=\"2\">\n\n<tbody><tr class=\"plainlinks\">\n<td><a href=\"https://upload.wikimedia.org/wikipedia/commons/3/3f/Spiti_River_Kaza_Himachal_Jun18_D72_7232.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original\" class=\"internal\" title=\"Spiti River Kaza Himachal Jun18 D72 7232.jpg\">This Photo</a> was taken by <i><b><a href=\"//commons.wikimedia.org/wiki/User:Tagooty\" title=\"User:Tagooty\">Timothy A. Gonsalves</a></b></i>.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email <a rel=\"nofollow\" class=\"external text\" href=\"mailto:tagooty@yahoo.com\">tagooty@yahoo.com</a> or write on <a class=\"external text\" href=\"https://commons.wikimedia.org/w/index.php?title=User_talk:Tagooty&amp;action=edit&amp;section=new\">my talk page</a>, for my information.  Please contact me before commercial use.\n</td></tr></tbody></table>\n<div style=\"clear:both; border:2px solid #00cc00; background-color:#f7f7f7; margin-top:6px;\">\n<table><tbody><tr><td style=\"padding:4px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Upload-problem2.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Upload-problem2.svg/120px-Upload-problem2.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"57\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Upload-problem2.svg/250px-Upload-problem2.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"159\" data-file-height=\"142\"></a></span>\n</td><td style=\"padding:4px;\"><div style=\"margin-top:0.5em;\">Please do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.<br>Otherwise you may upload an edited image with a new name. Please use one of the templates <a href=\"//commons.wikimedia.org/wiki/Template:Derived_from\" title=\"Template:Derived from\">derivative</a> or <a href=\"//commons.wikimedia.org/wiki/Template:Extracted_from\" title=\"Template:Extracted from\">extract</a>.</div>\n</td></tr></tbody></table></div>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "majuli": {
+    "status": "DOWNLOADED",
+    "destination": "Majuli",
+    "image": "/destinations/catalog/0141de25fdc6c0780f04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Doriya_River_of_Majuli.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Dhrubazaanphotography&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Dhrubazaanphotography (page does not exist)\">Dhrubazaan Photography</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "paradise beach": {
+    "status": "DOWNLOADED",
+    "destination": "Paradise Beach",
+    "image": "/destinations/catalog/850042e2a55b7639b344.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Paradise_beach_in_pondicherry.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ehteshaamk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ehteshaamk (page does not exist)\">Ehteshaam Khatri</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "polo forest": {
+    "status": "DOWNLOADED",
+    "destination": "Polo Forest",
+    "image": "/destinations/catalog/0b5d273f9348e414e234.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Polo_Forest_Area.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Naresh_Darji&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Naresh Darji (page does not exist)\">Naresh Darji</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "jibhi": {
+    "status": "EXISTING_PROJECT_PHOTO",
+    "destination": "Jibhi",
+    "image": "/destinations/catalog/f565c1aaaf46bdb11310.jpg",
+    "source": "Existing uploaded project asset /destinations/jibhi.jpg",
+    "artist": "",
+    "license": "Source attribution to confirm",
+    "license_url": ""
+  },
+  "daman": {
+    "status": "DOWNLOADED",
+    "destination": "Daman",
+    "image": "/destinations/catalog/b51ccb65551f8d2fae1a.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Evening_View_at_Devka_Beach,_Daman_-_panoramio.jpg",
+    "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161020041733/http://www.panoramio.com/user/6049705?with_photo_id=57166434\">Raman Patel</a>",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "jaipur": {
+    "status": "DOWNLOADED",
+    "destination": "Jaipur",
+    "image": "/destinations/catalog/5b2fa990487c5c7d39ea.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg",
+    "artist": "<b><a href=\"//commons.wikimedia.org/wiki/User:Chainwit.\" title=\"User:Chainwit.\">Chainwit.</a></b>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sundarbans": {
+    "status": "DOWNLOADED",
+    "destination": "Sundarbans",
+    "image": "/destinations/catalog/a4df5ce1fa0d8dea7da5.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Save_the_sundarbans_20.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Ahamedbinshihab\" title=\"User:Ahamedbinshihab\">Shihabur Rahman</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "munnar": {
+    "status": "DOWNLOADED",
+    "destination": "Munnar",
+    "image": "/destinations/catalog/c081cd8a3c959ecf1df2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Munnar_Overview.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Kondephy\" title=\"User:Kondephy\">Kondephy</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "leh": {
+    "status": "DOWNLOADED",
+    "destination": "Leh",
+    "image": "/destinations/catalog/80dd19091f6a4cee79c7.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Leh_City_seen_from_Shanti_Stupa.JPG",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Anir1uph\" title=\"User:Anir1uph\">Anirvan Shukla</a>",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "loktak lake": {
+    "status": "DOWNLOADED",
+    "destination": "Loktak Lake",
+    "image": "/destinations/catalog/179dac531fbadee7b4fb.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Loktak_Lake.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Sudiptorana&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Sudiptorana (page does not exist)\">Sudiptorana</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "doodhpathri": {
+    "status": "DOWNLOADED",
+    "destination": "Doodhpathri",
+    "image": "/destinations/catalog/9fd8324ca0ab0d883954.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A_bench_with_scenic_view_Doodhpathri_southwest_Jammu_Kashmir_India.jpg",
+    "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/28747587@N00\">Ankur P</a> from Pune, India",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "bundi": {
+    "status": "DOWNLOADED",
+    "destination": "Bundi",
+    "image": "/destinations/catalog/0f7054b3ebcdfba5a3f7.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundi_13.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Antoinetav\" title=\"User:Antoinetav\">Antoine Taveneaux</a>",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "chitrakote": {
+    "status": "DOWNLOADED",
+    "destination": "Chitrakote",
+    "image": "/destinations/catalog/d9cc63e12b2541c5eb94.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chitrakot_waterfalls.JPG",
+    "artist": "<a href=\"https://en.wikipedia.org/wiki/User:Iamg\" class=\"extiw\" title=\"wikipedia:User:Iamg\">Iamg</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "udaipur": {
+    "status": "DOWNLOADED",
+    "destination": "Udaipur",
+    "image": "/destinations/catalog/1547a8e88aeb8204a242.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Evening_view,_City_Palace,_Udaipur.jpg",
+    "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/14196341@N08\">Geri</a> from Biel/Bienne, Schweiz",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "ananthagiri hills": {
+    "status": "DOWNLOADED",
+    "destination": "Ananthagiri Hills",
+    "image": "/destinations/catalog/28a2ec09910689d0975d.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ananthagiri_Hills.JPG",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Praveen120&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Praveen120 (page does not exist)\">Praveen120</a>",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "haflong": {
+    "status": "DOWNLOADED",
+    "destination": "Haflong",
+    "image": "/destinations/catalog/b0dfb680bbfb4bb382b2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Synod_view_point,_Haflong.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:JyotiPN\" title=\"User:JyotiPN\">JyotiPN</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kolukkumalai": {
+    "status": "DOWNLOADED",
+    "destination": "Kolukkumalai",
+    "image": "/destinations/catalog/598e76e3962adb833366.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Beautiful_landscape_view_from_the_Kolukkumalai_Peak,_Munnar.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jan_J_George\" title=\"User:Jan J George\">Jan J George</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "valmiki nagar": {
+    "status": "DOWNLOADED",
+    "destination": "Valmiki Nagar",
+    "image": "/destinations/catalog/555e87c6da336196a4a7.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ValmikiNagar(Indo-Nepal)_Barrage.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Saddam19\" title=\"User:Saddam19\">Saddam19</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wayanad": {
+    "status": "DOWNLOADED",
+    "destination": "Wayanad",
+    "image": "/destinations/catalog/cadd7369f98012a6fbcb.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue,_Green_%26_White.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Karkiabhijeet&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Karkiabhijeet (page does not exist)\">Karkiabhijeet</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hundru falls": {
+    "status": "DOWNLOADED",
+    "destination": "Hundru Falls",
+    "image": "/destinations/catalog/b8285aefffa0f1e2e44d.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hundru_Falls,_Jharkhand,_India_4.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Herpking\" title=\"User:Herpking\">Kingshuk Mondal</a>",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "dawki": {
+    "status": "DOWNLOADED",
+    "destination": "Dawki",
+    "image": "/destinations/catalog/28f404451816f538a52d.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Umngot_river,_Dawki.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Donvikro\" title=\"User:Donvikro\">Vikramjit Kakati</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kavaratti": {
+    "status": "DOWNLOADED",
+    "destination": "Kavaratti",
+    "image": "/destinations/catalog/e79062e8835c5fd0403c.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kavaratti_Island,_Lakshadweep,_India_20160324-_DSC1618.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:The.chhayachitrakar&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:The.chhayachitrakar (page does not exist)\">The.chhayachitrakar</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kakkayam": {
+    "status": "DOWNLOADED",
+    "destination": "Kakkayam",
+    "image": "/destinations/catalog/c6a0e12c5d605d38477f.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kakkayam_Dam.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Nativeplants_garden&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Nativeplants garden (page does not exist)\">Nativeplants garden</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "agumbe": {
+    "status": "DOWNLOADED",
+    "destination": "Agumbe",
+    "image": "/destinations/catalog/3c3a844c6280cf78662f.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Agumbe_View_point.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Shashidhara_halady\" title=\"User:Shashidhara halady\">Shashidhara halady</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kolli hills": {
+    "status": "DOWNLOADED",
+    "destination": "Kolli Hills",
+    "image": "/destinations/catalog/ac913527c4e0fde3318e.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kollimalai_milagu_Thottam.JPG",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kollihillskarthi&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kollihillskarthi (page does not exist)\">Kollihillskarthi</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "chopta": {
+    "status": "DOWNLOADED",
+    "destination": "Chopta",
+    "image": "/destinations/catalog/434648adaf1c016ef046.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chopta_Valley.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Abhadra&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Abhadra (page does not exist)\">Anindita Bhadra</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "gulmarg": {
+    "status": "DOWNLOADED",
+    "destination": "Gulmarg",
+    "image": "/destinations/catalog/1e5e23d88a0cf705b043.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ancient_Temple,_Gulmarg.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Anuragfotoz&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Anuragfotoz (page does not exist)\">Anurag Kumar</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "agra": {
+    "status": "DOWNLOADED",
+    "destination": "Agra",
+    "image": "/destinations/catalog/316b3a33d09d8d36d352.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Yann\" title=\"User:Yann\">Yann</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:Yann\" title=\"User talk:Yann\"><span class=\"signature-talk\">talk</span></a>)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "amritsar": {
+    "status": "DOWNLOADED",
+    "destination": "Amritsar",
+    "image": "/destinations/catalog/e2f2e16b54cd54535a4d.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Temple_Amritsar_Gurudwara_(cropped).jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Shubhashishcamphor&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Shubhashishcamphor (page does not exist)\">Shubhashish</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "gokarna": {
+    "status": "DOWNLOADED",
+    "destination": "Gokarna",
+    "image": "/destinations/catalog/2058528a9152cc9e3f4c.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gokarna_Main_Beach.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Kondephy\" title=\"User:Kondephy\">Kondephy</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tarkarli": {
+    "status": "DOWNLOADED",
+    "destination": "Tarkarli",
+    "image": "/destinations/catalog/7c61a8dcb6b7128f2103.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tarkarli_Photo_by_Sandeep_Wairkar.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Rohitmuxx&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Rohitmuxx (page does not exist)\">Rohit Keluskar</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "chitrakoot": {
+    "status": "DOWNLOADED",
+    "destination": "Chitrakoot",
+    "image": "/destinations/catalog/2401a54e927d27b32d7b.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mandakini_river_in_chitrkoot.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Naitritya_verma\" title=\"User:Naitritya verma\">Naitritya verma</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "vagamon": {
+    "status": "DOWNLOADED",
+    "destination": "Vagamon",
+    "image": "/destinations/catalog/4e35a7c9bed36d5eeb49.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vagamon_meadows.JPG",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Visakh_wiki&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Visakh wiki (page does not exist)\">Visakh wiki</a>",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "rajgir": {
+    "status": "DOWNLOADED",
+    "destination": "Rajgir",
+    "image": "/destinations/catalog/535a4941a67e5008ff34.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shanti_Stupa_at_Rajgir_(cropped).jpg",
+    "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/64337707@N07\">Photo Dharma</a> from Penang, Malaysia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "laknavaram": {
+    "status": "DOWNLOADED",
+    "destination": "Laknavaram",
+    "image": "/destinations/catalog/9148ed27cf384f44b5d4.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Laknavaram_Hanging_Bridge_05.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Rangan_Datta_Wiki\" title=\"User:Rangan Datta Wiki\">Rangan Datta Wiki</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "qutub minar": {
+    "status": "DOWNLOADED",
+    "destination": "Qutub Minar",
+    "image": "/destinations/catalog/ab50fb862a1702ffe9e4.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Qutb_Minar_2022.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Wasir_kasab&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Wasir kasab (page does not exist)\">Wasir kasab</a>",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "baratang": {
+    "status": "DOWNLOADED",
+    "destination": "Baratang",
+    "image": "/destinations/catalog/33f58e6c949dc8764f1f.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Landscape_of_Baratang_Island,_Andaman_Island,_India.JPG",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Harvinder_Chandigarh\" title=\"User:Harvinder Chandigarh\">Harvinder Chandigarh</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tawang": {
+    "status": "DOWNLOADED",
+    "destination": "Tawang",
+    "image": "/destinations/catalog/aba6e297968a64606ffc.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_buddist_monastry.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kthatapalli&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kthatapalli (page does not exist)\">Kthatapalli</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "meghamalai": {
+    "status": "DOWNLOADED",
+    "destination": "Meghamalai",
+    "image": "/destinations/catalog/596ead82f10a18b3f86e.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Megamalai.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Sivaraj.mathi\" title=\"User:Sivaraj.mathi\">Sivaraj.mathi</a>",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "galgibaga beach": {
+    "status": "DOWNLOADED",
+    "destination": "Galgibaga Beach",
+    "image": "/destinations/catalog/5d7b362e131a8cf5226b.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Galgibaga_(100041893).jpg",
+    "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/17364099@N00\">Frederick Noronha  fredericknoronha1@gmail.com</a> from Goa, India, India",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "nubra valley": {
+    "status": "DOWNLOADED",
+    "destination": "Nubra Valley",
+    "image": "/destinations/catalog/a368ac320bb893fefe67.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:5_Nubra_valley.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Addy6697&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Addy6697 (page does not exist)\">Addy6697</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "shillong": {
+    "status": "DOWNLOADED",
+    "destination": "Shillong",
+    "image": "/destinations/catalog/9de948338ef4d7e204ac.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Elephant_Falls_II,_Shillong.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Pkd2512&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Pkd2512 (page does not exist)\">Prasanta Kr Dutta</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "unakoti": {
+    "status": "DOWNLOADED",
+    "destination": "Unakoti",
+    "image": "/destinations/catalog/93a7798cfebb4c38ea10.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Unakoti_3.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Barunghosh&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Barunghosh (page does not exist)\">Barunghosh</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "neermahal": {
+    "status": "DOWNLOADED",
+    "destination": "Neermahal",
+    "image": "/destinations/catalog/b0bcd9a2956cce10baca.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Neer_Mahal,_the_water_palace_of_Tripura_02.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Herpking\" title=\"User:Herpking\">Kingshuk Mondal</a>",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "pangong lake": {
+    "status": "DOWNLOADED",
+    "destination": "Pangong Lake",
+    "image": "/destinations/catalog/847f46bd018b461b12b2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pangong_lake.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Praveenpn&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Praveenpn (page does not exist)\">Praveenpn</a>",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "havelock island": {
+    "status": "DOWNLOADED",
+    "destination": "Havelock Island",
+    "image": "/destinations/catalog/f9f5651a33c9c6f9ac22.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Havelock,_Andaman_%26_Nicobar_Islands.JPG",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Vedha.kv&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Vedha.kv (page does not exist)\">Dr. K. Vedhagiri</a>",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "dooars": {
+    "status": "DOWNLOADED",
+    "destination": "Dooars",
+    "image": "/destinations/catalog/5b6bc5a0e38e36059b4f.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tea_garden_in_dooars.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Rajibnandi\" title=\"User:Rajibnandi\">Rajibnandi</a>",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "aizawl": {
+    "status": "DOWNLOADED",
+    "destination": "Aizawl",
+    "image": "/destinations/catalog/1516287983f19806a276.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mizoram_Assembly_House_(wider_view).jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:GeoEvan\" title=\"User:GeoEvan\">GeoEvan</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://www.polgeonow.com\">www.polgeonow.com</a>)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "morni hills": {
+    "status": "DOWNLOADED",
+    "destination": "Morni Hills",
+    "image": "/destinations/catalog/3b5587323637565dd456.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mornihills.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Sid_Sharma5911&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Sid Sharma5911 (page does not exist)\">Sid Sharma5911</a>",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "ooty": {
+    "status": "DOWNLOADED",
+    "destination": "Ooty",
+    "image": "/destinations/catalog/ab693c98a3ba1425b368.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ooty_lake.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Vinayaraj\" title=\"User:Vinayaraj\">Vinayaraj</a>",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "pelling": {
+    "status": "DOWNLOADED",
+    "destination": "Pelling",
+    "image": "/destinations/catalog/5d935b45daeaa9f0863d.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunrise_over_Kangchenjunga.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Shaan2noo&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Shaan2noo (page does not exist)\">Santanu Paul</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "red fort": {
+    "status": "DOWNLOADED",
+    "destination": "Red Fort",
+    "image": "/destinations/catalog/965ac50417aa494b3278.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Delhi_fort.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:PerSona77&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:PerSona77 (page does not exist)\">PerSona77</a>",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "netarhat": {
+    "status": "DOWNLOADED",
+    "destination": "Netarhat",
+    "image": "/destinations/catalog/030f66a64644d5df5be8.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pine_trees_of_Netarhat_Hill_station.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Flashthomsom&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Flashthomsom (page does not exist)\">Flashthomsom</a>",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "nongriat": {
+    "status": "DOWNLOADED",
+    "destination": "Nongriat",
+    "image": "/destinations/catalog/ee095caeb7f3d8180269.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Living_root_bridges,_Nongriat_village,_Meghalaya.jpg",
+    "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/45649858@N08\">Arshiya Urveeja Bose</a>",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "zuluk": {
+    "status": "DOWNLOADED",
+    "destination": "Zuluk",
+    "image": "/destinations/catalog/1b5b9d3d9502f3bcd7da.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Zuluk_at_dawn.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Tsen2006&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Tsen2006 (page does not exist)\">Tsen2006</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hogenakkal": {
+    "status": "DOWNLOADED",
+    "destination": "Hogenakkal",
+    "image": "/destinations/catalog/8cd998b4701cc8d364e5.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hogenakkal_Falls_Close.jpg",
+    "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/mithunkundu/\">Mithun Kundu</a>",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "pachmarhi": {
+    "status": "DOWNLOADED",
+    "destination": "Pachmarhi",
+    "image": "/destinations/catalog/6d3435257f258fd2aec7.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pachmarhi_valley_Madhya_Pradesh_INDIA.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Abhayashok\" title=\"User:Abhayashok\">Abhayashok</a>",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "saputara": {
+    "status": "DOWNLOADED",
+    "destination": "Saputara",
+    "image": "/destinations/catalog/52797023e05438b51ed8.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Saputara.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Giri_nani&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Giri nani (page does not exist)\">Sumeet photography</a>",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "auroville": {
+    "status": "DOWNLOADED",
+    "destination": "Auroville",
+    "image": "/destinations/catalog/9ded9116cce291a9d915.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Town_Hall_of_Auroville.jpg",
+    "artist": "Kaspar Konrad",
+    "license": "Public domain",
+    "license_url": ""
+  },
+  "dudhwa": {
+    "status": "DOWNLOADED",
+    "destination": "Dudhwa",
+    "image": "/destinations/catalog/31337d628a70a4413afb.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dudhwa_Tiger.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Biswarup11&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Biswarup11 (page does not exist)\">Biswarup11</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ukhrul": {
+    "status": "DOWNLOADED",
+    "destination": "Ukhrul",
+    "image": "/destinations/catalog/6a9527a070840d2f4651.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Partial_View_of_North-Eastern_Ukhrul_Town_01.JPG",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ac_apam&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ac apam (page does not exist)\">Ac apam</a>",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "coorg": {
+    "status": "DOWNLOADED",
+    "destination": "Coorg",
+    "image": "/destinations/catalog/10658e6e8311b25896ac.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tadiandamol_Valley,_Western_Ghats.jpg",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Mojo_jyojyo&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mojo jyojyo (page does not exist)\">Jyotirmoy</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+}

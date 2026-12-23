@@ -1,0 +1,6 @@
+SELECT DISTINCT ?item ?itemLabel ?coord ?image ?sitelinks ?admin ?adminLabel WHERE {
+ ?item wdt:P17 wd:Q668; wdt:P625 ?coord; wdt:P31/wdt:P279* wd:Q839954.
+ ?item rdfs:label ?itemLabel. FILTER(LANG(?itemLabel)="en")
+ OPTIONAL {?item wdt:P18 ?image.} OPTIONAL {?item wikibase:sitelinks ?sitelinks.}
+ OPTIONAL {?item wdt:P131 ?admin. ?admin rdfs:label ?adminLabel. FILTER(LANG(?adminLabel)="en")}
+} LIMIT 3500

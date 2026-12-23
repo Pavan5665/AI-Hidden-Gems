@@ -1,0 +1,92 @@
+[
+  {
+    "destination": "Agatti",
+    "state": "Lakshadweep",
+    "district": "Agatti",
+    "latitude": 10.8691122,
+    "longitude": 72.1952547,
+    "status": "VERIFIED",
+    "address": "Agatti, Lakshadweep, India",
+    "source": "Existing project location audit; not independently reverified in this run"
+  },
+  {
+    "destination": "Agra",
+    "state": "Uttar Pradesh",
+    "district": "Agra",
+    "latitude": 27.1752554,
+    "longitude": 78.0098161,
+    "status": "VERIFIED",
+    "address": "Agra, Uttar Pradesh, 280001, India",
+    "source": "Existing project location audit; not independently reverified in this run"
+  },
+  {
+    "destination": "Agumbe",
+    "state": "Karnataka",
+    "district": "Shivamogga",
+    "latitude": 13.5084827,
+    "longitude": 75.0962575,
+    "status": "VERIFIED",
+    "address": "Agumbe, Tirthahalli taluk, Shimoga, Karnataka, 577411, India",
+    "source": "Existing project location audit; not independently reverified in this run"
+  },
+  {
+    "destination": "Araku Valley",
+    "state": "Andhra Pradesh",
+    "district": "Alluri Sitharama Raju",
+    "latitude": 18.323442,
+    "longitude": 82.8805825,
+    "status": "VERIFIED",
+    "address": "Araku Valley, Alluri Sitharama Raju District, Andhra Pradesh, India",
+    "source": "Existing project location audit; not independently reverified in this run"
+  },
+  {
+    "destination": "Chitrakote",
+    "state": "Chhattisgarh",
+    "district": "Bastar",
+    "latitude": 19.2064044,
+    "longitude": 81.7002831,
+    "status": "VERIFIED",
+    "address": "Chitrakot Waterfalls, Madkadobra, Bastar, Chhattisgarh, India",
+    "source": "Existing project location audit; not independently reverified in this run"
+  },
+  {
+    "destination": "Coorg",
+    "state": "Karnataka",
+    "district": "Kodagu",
+    "latitude": 12.42149,
+    "longitude": 75.7387543,
+    "status": "VERIFIED",
+    "address": "Madikeri, Kodagu, Karnataka, India",
+    "source": "Existing project location audit; not independently reverified in this run"
+  },
+  {
+    "destination": "Lambasingi",
+    "state": "Andhra Pradesh",
+    "district": "Alluri Sitharama Raju",
+    "latitude": 17.8181813,
+    "longitude": 82.4927166,
+    "status": "VERIFIED",
+    "address": "Lambasingi, Chintapalle Mandal, Andhra Pradesh, India",
+    "source": "Existing project location audit; not independently reverified in this run"
+  },
+  {
+    "destination": "Ziro",
+    "state": "Arunachal Pradesh",
+    "district": "Lower Subansiri",
+    "latitude": 27.538668,
+    "longitude": 93.815355,
+    "status": "VERIFIED",
+    "address": "Ziro, Lower Subansiri, Arunachal Pradesh, India",
+    "source": "Existing project location audit; not independently reverified in this run"
+  },
+  {
+    "destination": "Hogenakkal",
+    "state": "Tamil Nadu",
+    "district": "Dharmapuri",
+    "latitude": 12.11842,
+    "longitude": 77.77586,
+    "status": "VERIFIED",
+    "address": "Hogenakkal waterfall area, Dharmapuri, Tamil Nadu",
+    "source": "User-confirmed Google Maps pin and administrator review screenshot, 4 November 2026"
+  }
+]
